@@ -3,7 +3,7 @@ name: mcte-enterprise-remoteaccess-test
 hosts:
   - name: remoteaccess
     base_box:
-      image: Enterprise-RemoteAccess-Gateway
+      image: Enterprise-RemoteAccess-Gateway-v1.1
       mgmt_user: ubuntu
     flavor: crczp.medium
 
